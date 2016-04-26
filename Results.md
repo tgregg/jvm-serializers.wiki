@@ -171,7 +171,7 @@ json/protostuff-manual                 67    1482    1939    3421    449   233
 xml/aalto-manual                       72    2153    3013    5166    653   304
 xml/woodstox-manual                    69    2733    4237    6970    653   304
 jboss-marshalling-river-manual         72    1858    5155    7013    483   240
-**ion/ion-java/binary-symtabs            67    4256    3834    8090    302   214**
+<b>ion/ion-java/binary-symtabs            67    4256    3834    8090    302   214</b>
 json/gson/manual                       77    4296    4605    8901    468   253
 json/json-smart/manual-tree            67    5337    3975    9312    495   265
 ion/ion-java/binary                    68    4993    5350   10343    394   298
